@@ -1,22 +1,12 @@
-# INFO 350 – Course-Long Project
+# INFO 350 – Final Project: Full-Stack Item Dashboard
 
 ## Project Overview
 
-This portfolio showcases the web development projects completed throughout my INFO 350 course at Virginia Commonwealth University. These projects demonstrate the progression from basic front-end development to building a full-stack web application.
+This project is a full-stack web application developed as part of my INFO 350 course at Virginia Commonwealth University. The application allows users to view and add items through an interactive dashboard connected to an Express.js back-end.
 
-## Course Projects
+## Project Objectives
 
-### Project 1 – Personal Dashboard
-A personal dashboard that uses HTML, CSS, and JavaScript to display and dynamically update profile information.
-
-### Project 2 – Interactive Dashboard
-An interactive dashboard featuring user input, dynamic profile updates, and customizable colors.
-
-### Project 3 – Community Dashboard
-A dashboard that retrieves and displays user and post information from an external API using JavaScript and the Fetch API.
-
-### Final Project – Full-Stack Item Dashboard
-A full-stack web application that allows users to view and add items through an interactive dashboard connected to an Express.js back-end.
+The objective of this project was to develop and deploy a functional full-stack web application that demonstrates front-end development, server-side programming, API integration, and environment variable configuration.
 
 ## Technologies Used
 
@@ -27,32 +17,47 @@ A full-stack web application that allows users to view and add items through an 
 - Express.js
 - REST APIs
 - JSON
+- dotenv
 - GitHub
 - Render
-- dotenv
 
-## Final Project Features
+## Key Features
 
-- Interactive item management
+- Interactive item dashboard
+- Ability to view and add items
 - GET and POST API endpoints
+- JSON request and response handling
+- Request logging middleware
 - Environment variable configuration
-- Request logging
-- Loading indicators
-- Error handling
-- Responsive interface
+- Loading indicators and error handling
+- Responsive data cards
+- Hover effects and animations
+
+## API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/items | Retrieves all items |
+| POST | /api/items | Adds a new item |
+| GET | /api/config | Retrieves the application name |
 
 ## Skills Demonstrated
 
-- Front-end and back-end development
-- API integration
-- DOM manipulation
-- Event handling
-- Asynchronous programming
+- Full-stack web development
+- Front-end and back-end integration
+- REST API development
+- Asynchronous JavaScript programming
+- Error handling and debugging
 - Environment variable management
-- Web application deployment
+- Cloud application deployment
 
-## Live Final Project
+## Live Application
 
+[View My Final Project](https://final-project-dashboard-guzx.onrender.com)
+
+## Project Outcome
+
+Through this project, I gained practical experience designing, developing, and deploying a full-stack web application. I strengthened my programming, problem-solving, and web development skills while learning how to connect front-end interfaces with back-end services.
 https://final-project-dashboard-guzx.onrender.com
 
 ## Project Outcome
